@@ -85,6 +85,11 @@ body::after {
 
 #time {
   font-size: 400%;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#date {
+  font-family: 'Courier New', Courier, monospace;
 }
 
 .imgText {

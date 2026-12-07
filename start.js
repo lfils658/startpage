@@ -32,18 +32,111 @@ setInterval(updateClock, 1000);
 
 function updateTimeOfDay() {
   const tod = document.getElementById('tod');
-  const hour = new Date().getHours();
+  const now = new Date();
 
-  let label;
-  if (hour >= 5 && hour < 12) {
-    label = 'morning!';
-  } else if (hour >= 12 && hour < 18) {
-    label = 'afternoon';
-  } else {
-    label = 'evening.';
+  const month = now.getMonth(); // 0-11
+  const day = now.getDate();
+  const year = now.getFullYear();
+  const hour = now.getHours();
+
+  let label = getHolidayGreeting(now);
+
+  if (!label) {
+    if (hour >= 5 && hour < 12) {
+      label = 'Good morning!';
+    } else if (hour >= 12 && hour < 18) {
+      label = 'Good afternoon!';
+    } else {
+      label = 'Good evening!';
+    }
   }
 
   tod.textContent = label;
+}
+
+function getHolidayGreeting(date) {
+  const month = date.getMonth();
+  const day = date.getDate();
+  const weekday = date.getDay();
+
+  // Fixed-date holidays
+  if (month === 0 && day === 1) {
+    return '🎆 Happy New Year!';
+  }
+
+  if (month === 1 && day === 14) {
+    return "❤️ Happy Valentine's Day!";
+  }
+
+  if (month === 2 && day === 17) {
+    return "☘️ Happy St. Patrick's Day!";
+  }
+
+  if (month === 6 && day === 4) {
+    return '🇺🇸 Happy Independence Day!';
+  }
+
+  if (month === 9 && day === 31) {
+    return '🎃 Happy Halloween!';
+  }
+
+  if (month === 10 && day === 11) {
+    return '🎖️ Happy Veterans Day!';
+  }
+
+  if (month === 11 && day === 24) {
+    return '🎄 Merry Christmas!';
+  }
+
+  // Thanksgiving (4th Thursday in November)
+  if (
+    month === 10 &&
+    weekday === 4 &&
+    day >= 22 &&
+    day <= 28
+  ) {
+    return '🦃 Happy Thanksgiving!';
+  }
+
+  // Mother's Day (2nd Sunday in May)
+  if (
+    month === 4 &&
+    weekday === 0 &&
+    day >= 8 &&
+    day <= 14
+  ) {
+    return "🌸 Happy Mother's Day!";
+  }
+
+  // Father's Day (3rd Sunday in June)
+  if (
+    month === 5 &&
+    weekday === 0 &&
+    day >= 15 &&
+    day <= 21
+  ) {
+    return "👔 Happy Father's Day!";
+  }
+
+  // Labor Day (1st Monday in September)
+  if (
+    month === 8 &&
+    weekday === 1 &&
+    day <= 7
+  ) {
+    return '💼 Happy Labor Day!';
+  }
+
+  // Memorial Day (Last Monday in May)
+  if (
+    month === 4 &&
+    weekday === 1 &&
+    day >= 25
+  ) {
+    return '🌺 Happy Memorial Day!';
+  }
+
+  return null;
 }
 
 updateTimeOfDay();

@@ -1,8 +1,6 @@
-![Startpage icon](./icon.ico)
 # Startpage
-### A simple yet elegant homepage
-With the Unified Search, you can search your bookmarks, search the web, or type any URL directly. 
-[Try it out!](https://lfils658.github.io/startpage/)
+| ![Startpage icon](./icon.ico) | **A simple yet elegant homepage.** <br> With the Unified Search, you can search your bookmarks, search the web, or type any URL directly. [Try it out!](https://lfils658.github.io/startpage/)|
+|-------------------------------|:----------------------------------|
 
 ## Features
  - Import bookmarks

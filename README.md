@@ -1,4 +1,5 @@
 ![Startpage icon](./icon.ico)
+![Startpage icon](./icon.png)
 # Startpage
 ### A simple yet elegant homepage
 With the Unified Search, you can search your bookmarks, search the web, or type any URL directly. 

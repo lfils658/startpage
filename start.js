@@ -72,6 +72,10 @@ function getHolidayGreeting(date) {
     return "☘️ Happy St. Patrick's Day!";
   }
 
+  if (month === 3 && day === 4) {
+    return 'May the 4th be with you!';
+  }
+
   if (month === 6 && day === 4) {
     return '🇺🇸 Happy Independence Day!';
   }
@@ -85,7 +89,7 @@ function getHolidayGreeting(date) {
   }
 
   if (month === 11 && day === 24) {
-    return '🎄 Merry Christmas!';
+    return '&#127482;&#127480; Merry Christmas!';
   }
 
   if (month === 12 && day === 24) {

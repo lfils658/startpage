@@ -60,28 +60,32 @@ function getHolidayGreeting(date) {
   const weekday = date.getDay();
 
   // Fixed-date holidays
-  if (month === 1 && day === 1) {
+  if (month === 0 && day === 1) {
     return '🎆 Happy New Year!';
   }
 
-  if (month === 2 && day === 14) {
+  if (month === 1 && day === 14) {
     return "❤️ Happy Valentine's Day!";
   }
 
-  if (month === 3 && day === 17) {
+  if (month === 2 && day === 17) {
     return "☘️ Happy St. Patrick's Day!";
   }
 
-  if (month === 7 && day === 4) {
+  if (month === 6 && day === 4) {
     return '🇺🇸 Happy Independence Day!';
   }
 
-  if (month === 10 && day === 31) {
+  if (month === 9 && day === 31) {
     return '🎃 Happy Halloween!';
   }
 
-  if (month === 11 && day === 11) {
+  if (month === 10 && day === 11) {
     return '🎖️ Happy Veterans Day!';
+  }
+
+  if (month === 11 && day === 24) {
+    return '🎄 Merry Christmas!';
   }
 
   if (month === 12 && day === 24) {

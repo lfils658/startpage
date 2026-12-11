@@ -89,11 +89,15 @@ function getHolidayGreeting(date) {
   }
 
   if (month === 11 && day === 24) {
-    return '&#127482;&#127480; Merry Christmas!';
+    return '🎄 Merry Christmas!';
   }
 
-  if (month === 12 && day === 24) {
+  if (month === 11 && day === 25) {
     return '🎄 Merry Christmas!';
+  }
+
+  if (month === 11 && day === 31) {
+    return '🎆 Happy New Year!';
   }
 
   // Thanksgiving (4th Thursday in November)

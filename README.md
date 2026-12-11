@@ -11,7 +11,9 @@
 
 ## Intstallation
  1. Set your browser's start page to `https://lfils658.github.io/startpage/`
- 2. Set your browser's new tab page to `https://lfils658.github.io/startpage/`. NOTE: Some browsers will not allow you to set a custom new tab page. To remedy this, you can install a custom new tab page extension or switch to a better browser.
+ 2. Set your browser's new tab page to `https://lfils658.github.io/startpage/`.
+> [!NOTE]
+> Some browsers will not allow you to set a custom new tab page. To remedy this, you can install a custom new tab page extension or switch to a better browser.
 
 ## Customization
  1. Customize your search. On the start page, click the settings icon and select your search engine of choice from the dropdown menu.

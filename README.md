@@ -4,9 +4,9 @@
 
 ## Features
  - Import bookmarks
- - Customize search engine (Google, DuckDuckGo, Bing, Brave Search, or Yahoo!)
- - Current date/time display
- - Current weather for your location (Location permission required)
+ - Customize your search engine (Google, DuckDuckGo, Bing, Brave Search, Yahoo!, Startpage, Qwant, Lycos, Info.com, Dogpile, Web Crawler, Mojeek, or Ecosia)
+ - Current date/time display (device time)
+ - Current weather for your location (Optional, location permission required)
  - Your bookmarks and search engine selection are stored locally
 
 ## Intstallation

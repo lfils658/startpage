@@ -214,7 +214,15 @@ const searchEngines = {
   DuckDuckGo: 'https://duckduckgo.com/?q=',
   Bing: 'https://www.bing.com/search?q=',
   Brave: 'https://search.brave.com/search?q=',
-  Yahoo: 'https://search.yahoo.com/search?p='
+  Yahoo: 'https://search.yahoo.com/search?p=',
+  Startpage: 'https://www.startpage.com/sp/search?query=',
+  Qwant: 'https://www.qwant.com/?q=',
+  Lycos: 'https://search2.lycos.com/search?kw=',
+  Info: 'https://www.info.com/serp?q=',
+  Dogpile: 'https://www.dogpile.com/search?q=',
+  WebCrawler: 'https://www.webcrawler.com/?q=',
+  Mojeek: 'https://www.mojeek.com/search?q=',
+  Ecosia: 'https://www.ecosia.org/search?q='
 };
 
 let records = [];
